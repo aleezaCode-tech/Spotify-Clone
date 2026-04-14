@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Betania+Patmos+In&family=Martel+Sans:wght@200;300;600&family=Montserrat:ital,wght@0,700;1,700&family=Poppins:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- NavBar  -->
+    <nav>
+        <div class="left-half">
+            <div class="logo"><i class="fa-brands fa-spotify"></i></div>
+            <div class="home-icon"><i class="fa-solid fa-house"></i></div>
+            <div class="search-bar">
+                <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <input type="text" class="input-box" placeholder="What do you want to play?">
+                <div class="browse"><i class="fa-solid fa-folder-open"></i></div>
+            </div>
+        </div>
+        <div class="right-half">
+            <div class="right-half-p1">
+                <p class="nav-text">Premium</p>
+                <p class="nav-text">Support</p>
+                <p class="nav-text">Download</p>
+            </div>
+            <div class="right-half-p2">
+                <div class="nav-text install"  ><i class="fa-regular fa-circle-down"></i> Install App</div>
+                <d class="nav-text signup"> Sign up</div>
+                <button class="login-btn">Log in</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main- left part -->
+     <div class="main">
+      <div class="main-left-part">
+        <div class="library">
+          <p>Your Library</p>
+          <div>+</div>
+        </div>
+
+          <div class="box-container">
+            <div class="box">
+              <h4>Create your first playlist</h4>
+            <p>It's easy, we"ll help you</p>
+            <button >Create playlist</button>
+            </div>
+            <div class="box">
+              <h4>Let's find some podcasts to follow</h4>
+            <p>We'll keep you updated on new episodes</p>
+            <button >Browse podcasts</button>
+            </div>
+          </div>
+      </div>
+      <!-- main-right-part -->
+
+      <div class="main-right-part">
+        
+        <div class="music-section">
+          <h2>Popular songs</h2>
+          <div class="songs">
+            <div class="music-card">
+              <img src="assests/songs-cover/1.jpg.jfif" alt="">
+              <div class="music-play-btn"><i id="1" class="playMusic fa-solid fa-circle-play"></i></div>
+              <div class="img-title">Majboor</div>
+              <div class="img-description">Sheheryar Rehan,Zoha Waseem</div>
+            </div>
+            <div class="music-card">
+              <img src="assests/songs-cover/2.jfif" alt="">
+              <div class="music-play-btn"><i id="2" class="playMusic fa-solid fa-circle-play"></i></div>
+              <div class="img-title">Khasara</div>
+              <div class="img-description">Abdul Hannan,Samar Jafri</div>
+            </div>
+            <div class="music-card">
+              <img src="assests//songs-cover/3.jfif" alt="">
+              <div class="music-play-btn"><i id="3" class="playMusic fa-solid fa-circle-play"></i></div>
+              <div class="img-title">Jealous</div>
+              <div class="img-description">9mice,Egor Kreed,тёмный принц,madk1d</div>
+            </div>
+            <div class="music-card">
+              <img src="assests//songs-cover/4.jfif" alt="">
+              <div class="music-play-btn"><i id="4" class="playMusic fa-solid fa-circle-play"></i></div>
+              <div class="img-title">Bairan</div>
+              <div class="img-description">Banjaare</div>
+            </div>
+            <div class="music-card">
+              <img src="assests//songs-cover/5.jfif" alt="">
+              <div class="music-play-btn"><i id="5" class="playMusic fa-solid fa-circle-play"></i></div>
+              <div class="img-title">Hum</div>
+              <div class="img-description">Murtaza Qizilbash</div>
+            </div>
+            <div class="music-card">
+              <img src="assests//songs-cover/6.jfif" alt="">
+              <div class="music-play-btn"><i id="6" class="playMusic fa-solid fa-circle-play"></i></div>
+              <div class="img-title">Jhol</div>
+              <div class="img-description">Maanu,Annural Khalid</div>
+            </div>
+            <div class="music-card">
+              <img src="assests//songs-cover/7.jfif" alt="">
+              <div class="music-play-btn"><i id="7" class="playMusic fa-solid fa-circle-play"></i></div>
+              <div class="img-title">Gal Sun</div>
+              <div class="img-description">Sabat Batin,Rackstar</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="music-section">
+          <h2>Kpop </h2>
+          <div class="songs">
+            <div class="music-card">
+              <img src="assests/songs-cover/8.jpg" alt="">
+              <div class="music-play-btn"><i id="8" class="playMusic fa-solid fa-circle-play"></i></div>
+              <div class="img-title">Apt</div>
+              <div class="img-description">Rose</div>
+            </div>
+            <div class="music-card">
+              <img src="assests/songs-cover/9.png" alt="">
+              <div class="music-play-btn"><i id="9" class="playMusic fa-solid fa-circle-play"></i></div>
+              <div class="img-title">Winter Bear</div>
+              <div class="img-description">BTS-V</div>
+            </div>
+            
+            
+            
+            
+            
+          </div>
+        </div>
+       
+        <div class="music-section">
+          <h2>Popular albums and singles</h2>
+          <div class="songs">
+            <div class="music-card">
+              <img src="assests/songs-cover/10.jpg" alt="">
+              <div class="music-play-btn"><i id="10" class="playMusic fa-solid fa-circle-play"></i></div>
+              <div class="img-title">Kahani Suno 2.0</div>
+              <div class="img-description">Kafi Khalil</div>
+            </div>
+            <div class="music-card">
+              <img src="assests/songs-cover/11.jpg" alt="">
+              <div class="music-play-btn"><i id="11" class="playMusic fa-solid fa-circle-play"></i></div>
+              <div class="img-title">Rangrez</div>
+              <div class="img-description">Lakhwinder Wadali</div>
+            </div>
+            
+            <div class="music-card">
+              <img src="assests//songs-cover/12.jfif" alt="">
+              <div class="music-play-btn"><i id="12" class="playMusic fa-solid fa-circle-play"></i></div>
+              <div class="img-title">Normal</div>
+              <div class="img-description">BTS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- Player -->
+     <div class="player-bar">
+       <div class="now-bar">
+        <img src="assests/songs-cover/1.jfif" alt="">
+        <div>
+          <div class="img-title-info">title 1</div>
+          <div class="img-des-info">description</div>
+        </div>
+       </div>
+       <div class="music-controller">
+        <div class="player">
+          <div ><i id="shuffle" class="player-btns fa-solid fa-shuffle"></i></div>
+          <div ><i id="backward" class="player-btns fa-solid fa-backward-step"></i></div>
+          <div ><i id="play" class="player-btns fa-solid fa-circle-play" ></i></div>
+          <div ><i id="forward" class="player-btns fa-solid fa-forward-step"></i></div>
+          <div ><i id="repeat" class="player-btns fa-solid fa-repeat"></i></div>
+        </div>
+  
+        <div>
+          <input type="range" name="" id="progressBar" value="0">
+        </div>
+       </div>
+       <div></div>
+     </div>
+     <script src="script.js"></script>
+  </body>
+
+</html>
